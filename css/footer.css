@@ -1,0 +1,9 @@
+.logo-footer{
+  /* background-color: #251819; */
+  display: flex;
+  align-items: center;
+  padding-top: 90px;
+  font-size: 12px;
+  gap: 10px;
+  padding-left: 150px;
+}

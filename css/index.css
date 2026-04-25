@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+}
+
+body.dark-mode i{
+    /* background-color: #121212; */
+    color: #ffffff;
+}
+
+
+body.dark-mode .card {
+  background: #2F2223;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+
+
+body.dark-mode .card h2,
+body.dark-mode .card h3 {
+  color: #ffffff;
+}
+
+
+
+body.dark-mode .like {
+  color: #ffffff;
+}
+
+
+body.dark-mode .card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
